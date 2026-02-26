@@ -20,4 +20,10 @@ export class AppController {
   getJson(): object {
     return this.appService.getJson();
   }
+
+  @Get('showjson')
+  getShowJson(): object {
+    return this.appService.getShowJson();
+  }
+
 }
